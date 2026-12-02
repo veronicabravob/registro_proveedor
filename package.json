@@ -26,8 +26,8 @@
     "modulo:empaquetar": "npm run modulo:empaquetar -w backend"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "^26.6.11",
     "concurrently": "^10.0.7",
     "typescript": "^7.0.2"
   }
